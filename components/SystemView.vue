@@ -69,11 +69,11 @@
                     </td>
                     <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-800 dark:text-gray-300">
                       <div class="flex">
-                        <p class="text-red-500">{{ system.severities.catI }}</p>
+                        <p class="text-severity-cat1">{{ system.severities.catI }}</p>
                         /
-                        <p class="text-orange-600">{{ system.severities.catII }}</p>
+                        <p class="text-severity-cat2">{{ system.severities.catII }}</p>
                         /
-                        <p class="text-yellow-500">{{ system.severities.catIII }}</p>
+                        <p class="text-severity-cat3">{{ system.severities.catIII }}</p>
                         <UTooltip
                           v-if="system.override"
                           :ui="{

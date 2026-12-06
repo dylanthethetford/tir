@@ -20,6 +20,11 @@ module.exports = {
           not_applicable: "#38bdf8", // sky-500
           default: "#1f2937", // gray-800
         },
+        severity: {
+          cat1: { DEFAULT: "#ef4444", hover: "#f87171" }, // red-500, red-400
+          cat2: { DEFAULT: "#f97316", hover: "#fb923c" }, // orange-500, orange-400
+          cat3: { DEFAULT: "#eab308", hover: "#facc15" }, // yellow-500, yellow-400
+        },
       },
       fontFamily: {
         sans: ["Inter var", ...defaultTheme.fontFamily.sans],

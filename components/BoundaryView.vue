@@ -64,11 +64,11 @@
                     </td>
                     <td class="whitespace-nowrap px-3 py-4 text-sm text-gray-600 dark:text-gray-300">
                       <div class="flex">
-                        <p class="text-red-500">{{ evaluation.severities.catI }}</p>
+                        <p class="text-severity-cat1">{{ evaluation.severities.catI }}</p>
                         /
-                        <p class="text-orange-500">{{ evaluation.severities.catII }}</p>
+                        <p class="text-severity-cat2">{{ evaluation.severities.catII }}</p>
                         /
-                        <p class="text-yellow-500">{{ evaluation.severities.catIII }}</p>
+                        <p class="text-severity-cat3">{{ evaluation.severities.catIII }}</p>
                       </div>
                     </td>
                   </tr>

@@ -103,15 +103,15 @@
                         :class="[
                           item.current
                             ? index === 0
-                              ? 'text-red-500 hover:text-red-400'
+                              ? 'text-severity-cat1 hover:text-severity-cat1-hover'
                               : index === 1
-                                ? 'text-orange-500 hover:text-orange-400'
-                                : 'text-yellow-500 hover:text-yellow-400'
+                                ? 'text-severity-cat2 hover:text-severity-cat2-hover'
+                                : 'text-severity-cat3 hover:text-severity-cat3-hover'
                             : index === 0
-                              ? 'text-gray-400 hover:text-red-500'
+                              ? 'text-gray-400 hover:text-severity-cat1'
                               : index === 1
-                                ? 'text-gray-400 hover:text-orange-500'
-                                : 'text-gray-400 hover:text-yellow-500',
+                                ? 'text-gray-400 hover:text-severity-cat2'
+                                : 'text-gray-400 hover:text-severity-cat3',
                           'group flex gap-x-3 rounded-md p-2 text-sm font-semibold leading-6',
                         ]"
                         @click.prevent="
@@ -124,10 +124,10 @@
                         <span
                           :class="[
                             index === 0
-                              ? 'bg-red-500'
+                              ? 'bg-severity-cat1'
                               : index === 1
-                                ? 'bg-orange-500'
-                                : 'bg-yellow-500',
+                                ? 'bg-severity-cat2'
+                                : 'bg-severity-cat3',
                             'relative inline-flex h-2 w-2 self-center rounded-full',
                           ]"
                         ></span>
